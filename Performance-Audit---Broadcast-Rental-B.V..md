@@ -41,11 +41,6 @@ Je ziet nog wel dat er 3 frames zijn waarbij de pagina nog niets laat zien.
 
   * Zorg voor een snelle, goed geoptimaliseerde hosting.
 
-* JavaScript en CSS requests optimaliseren
-
-  * Gebruik inline CSS waar mogelijk.
-  * Verkleinen (minifying) van CSS en JavaScript.
-
 <hr>
 
 ### Cumulative Layout Shift (CLS) 
@@ -68,6 +63,11 @@ FCP meet hoe lang het duurt voordat de browser het eerste stuk DOM-inhoud weerge
 
 Bij de resultaten van de meting zien we dat de FCP 0,7 seconde meet. Dit is best snel, toch zijn er nog 3 frames waarbij de gebruiker nog niks kan zien.
  
+* JavaScript en CSS requests optimaliseren
+
+  * Gebruik inline CSS waar mogelijk.
+  * Verkleinen (minifying) van CSS en JavaScript.
+
 ![image](https://user-images.githubusercontent.com/64197688/233487294-2ef8fdf1-5996-494f-817a-ac1549078c14.png)
 
 #### Verbeterpunten
