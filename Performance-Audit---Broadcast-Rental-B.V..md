@@ -105,7 +105,5 @@ De website had een score van 70 ms, een groene score dus. Maar als we verder kij
 
 ## Kleine presentatie van mijn bevindingen en ideeën
 
-
-
-
+<img src="https://github.com/Siem-P/performance-matters-performance-audit/assets/64197688/71a3fa52-3490-4182-8d94-0116d5a64a25" width="700">
 
