@@ -102,3 +102,10 @@ De website had een score van 70 ms, een groene score dus. Maar als we verder kij
 
 ![image](https://user-images.githubusercontent.com/64197688/233500989-a5c93d17-dbf7-42a2-a18b-44f347a0c783.png)
 
+
+## Kleine presentatie van mijn bevindingen en ideeën
+
+
+
+
+
